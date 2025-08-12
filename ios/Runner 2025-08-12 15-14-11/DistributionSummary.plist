@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bvg_transport.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>75A8BC41D6F1779EF3A8AED1067B3793B26A71A0</string>
+				<key>dateExpires</key>
+				<string>06/12/25</string>
+				<key>type</key>
+				<string>Apple Development</string>
+			</dict>
+			<key>embeddedBinaries</key>
+			<array>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>1.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>75A8BC41D6F1779EF3A8AED1067B3793B26A71A0</string>
+						<key>dateExpires</key>
+						<string>06/12/25</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>App.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>W72GC72X9W</string>
+						<key>name</key>
+						<string>Triveni Global Software Services LLP</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>1.0</string>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>1.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>75A8BC41D6F1779EF3A8AED1067B3793B26A71A0</string>
+						<key>dateExpires</key>
+						<string>06/12/25</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>Flutter.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>W72GC72X9W</string>
+						<key>name</key>
+						<string>Triveni Global Software Services LLP</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>1.0</string>
+				</dict>
+			</array>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>W72GC72X9W.com.tgsapp.triveni</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>W72GC72X9W</string>
+				<key>get-task-allow</key>
+				<true/>
+			</dict>
+			<key>name</key>
+			<string>Runner.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>a1af9e6d-1258-427b-a4c2-1a78b3b3c7bc</string>
+				<key>dateExpires</key>
+				<string>11/08/26</string>
+				<key>name</key>
+				<string>iOS Team Provisioning Profile: com.tgsapp.triveni</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>W72GC72X9W</string>
+				<key>name</key>
+				<string>Triveni Global Software Services LLP</string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>
